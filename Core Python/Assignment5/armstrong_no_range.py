@@ -1,0 +1,17 @@
+#4. Armstrong numbers in range
+
+start = int(input("Enter start:"))
+end = int(input("Enter end:"))
+
+for num in range(start, end+1):
+    temp = num
+    digits = len(str(num))
+    sum = 0
+
+    while(temp > 0):
+        digit = temp % 10
+        sum += digit ** digits
+        temp //= 10
+
+    if(sum == num):
+        print(num)
